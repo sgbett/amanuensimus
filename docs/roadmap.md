@@ -2,23 +2,29 @@
 
 The execution tracker for Amanuensimus. VISION.md holds the *why* and the four pillars in full; this holds *where we are* and *what's next*, phrased so issues can hang off it. A living document — amend it, don't preserve it.
 
-## Status — 2026-08-17
+## Status — 2026-08-26
 
 - **Phase 0 (grounding): done.** CLAUDE.md, VISION.md, ETHICS.md stable.
 - **Site: live.** amanuensimus.com — the first working demonstration of the disclosure pillar. Public repo (MIT), README, favicon, OG card, footer.
 - **Licence: decided** — MIT (resolves VISION open question 1).
 - **Code: none yet.** The Python package is still target.
 - **2026-08-25:** direction note added — [procedural-abundance.md](procedural-abundance.md), reading Craig Wright's academia essay into the framework. Sharpens the purpose of the reading and writing tools; new items below carry the tag *(PA)*. Its four amendments to CLAUDE/VISION/ETHICS are accepted and landed.
+- **2026-08-26:** voicing architecture settled — [voicing.md](voicing.md). Decode-time expert steering anchored on an external corpus; pillar-1 items below firmed. Gated on corpus assembly.
 
 ## Pillars — status and next work
 
 Each pillar owns an interface (VISION has the detail). The items below are issue-sized.
 
-### 1 · Voice fidelity — *seeded, unbuilt*
-Origin: the earlier style-transfer enquiry that revealed measurement-alone is insufficient — the reframe that started this project. The measurement math already exists there to lift.
+### 1 · Voice fidelity — *architecture settled, unbuilt*
+Origin: the earlier style-transfer enquiry that revealed measurement-alone is insufficient — the reframe that started this project. The measurement math already exists there to lift. The generation architecture is now fixed — see [voicing.md](voicing.md): decode-time expert steering, anchored on an external corpus.
 - [ ] Lift the measurement math into a library (`voice.measure`, `voice.detect_ai`).
+- [ ] Corpus pipeline: stratify-and-purify — authorship-filter as a *delete* (transcripts split exactly by role tag; emails quote-stripped), register/craft-filter as *tag-and-weight* (range is voice; only non-prose deleted). Transcripts (`/transcript` logs) are the primary source.
+- [ ] Voice expert: LoRA a small open base on the purified corpus; the (expert − base) logit difference is the steering signal (proxy-tuning / DExperts).
+- [ ] Decode-time steerer + the hybrid path: Claude drafts, an open steered model re-decodes it under Simon-steering. (Claude itself cannot be steered — closed logits.)
 - [ ] Retrieval interface: rank the author's corpus by stylometric similarity, feed top-K as conditioning (`voice.retrieve`).
-- [ ] Grounding experiment (Phase 1): blind-test prompted transfer vs retrieval-augmented few-shot, scored by the diagnostic layer.
+- [ ] Grounding experiment (Phase 1): blind-test prompted transfer vs retrieval-augmented few-shot vs decode-time steering, scored by the diagnostic layer.
+- [ ] Drift gate: run `voice.detect_ai` (inverted) as a calibrated classifier on Cabinet's verdict seam — accept/iterate against precision/recall floors.
+- [ ] Bootstrap curation: seed on obvious signal, rank noisy sources with a first-pass expert, confirm, retrain (an active-learning calibration loop).
 - [ ] Multi-author profiles (needed downstream; see Open decisions).
 - [ ] *(PA)* Directional drift: treat the machine exemplar as a named attractor, not just distance-from-author — drift *toward* it is the failure mode. Fidelity as anti-laundering.
 
