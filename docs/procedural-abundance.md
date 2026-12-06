@@ -89,4 +89,4 @@ Amendments accepted (Simon, 25 August 2026) and landed in the core docs this pas
 
 ## Provenance
 
-Drafted with Simon Bettison in a Claude Code session (Anthropic, 25 August 2026), working from Wright's essay and Simon's reading notes on it. The essay quotations are verbatim from the published article; the negative-inference approach is Simon's sketch, developed one step here; the mapping onto the four pillars and the proposed amendments are the session's collaborative product, and Simon answers for what stands. A living document — amend it, don't preserve it.
+Drafted with Simon Bettison in a Claude Code session (Claude Fable 5, Anthropic, 25 August 2026), working from Wright's essay and Simon's reading notes on it. The essay quotations are verbatim from the published article; the negative-inference approach is Simon's sketch, developed one step here; the mapping onto the four pillars and the proposed amendments are the session's collaborative product, and Simon answers for what stands. A living document — amend it, don't preserve it.
