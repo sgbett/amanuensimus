@@ -12,3 +12,6 @@ scratch/
 
 # Security audit (kept local)
 security/
+
+# Private working material: never committed (local/articles is the ideas dumping ground)
+local/
