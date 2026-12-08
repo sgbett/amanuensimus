@@ -23,10 +23,13 @@ Primary sources the articles and documents cite. The files themselves sit in the
 - **`1978-goldman-epistemics.pdf`**. Goldman, A. I. (1978). "Epistemics: The Regulative Theory of Cognition." *Journal of Philosophy*, 75(10), 509–523. doi:10.2307/2025838.
 - **`1986-goldman-epistemology-and-cognition.pdf`**. Goldman, A. I. (1986). *Epistemology and Cognition*. Cambridge, MA: Harvard University Press.
 - **`1999-goldman-knowledge-in-a-social-world.pdf`**. Goldman, A. I. (1999). *Knowledge in a Social World*. Oxford: Oxford University Press.
-- **`1905-jung-cryptomnesia.pdf`**. Jung, C. G. (1905). "Cryptomnesia." In *Collected Works*, vol. 1, *Psychiatric Studies*, trans. R. F. C. Hull. Princeton University Press. Needed only if an article cites the 1905 essay rather than the 1902 case above; the CW listing dates it 1904.
 - **`1985-hardwig-epistemic-dependence.pdf`**. Hardwig, J. (1985). "Epistemic Dependence." *Journal of Philosophy*, 82(7), 335–349. doi:10.2307/2026523.
 - **`1983-wilson-second-hand-knowledge.pdf`**. Wilson, P. (1983). *Second-Hand Knowledge: An Inquiry into Cognitive Authority*. Westport, CT: Greenwood Press.
 - **`2024-chiriatti-et-al-system-0.pdf`**. Chiriatti, M., Ganapini, M., Panai, E., Ubiali, M. & Riva, G. (2024). "The case for human–AI interaction as system 0 thinking." *Nature Human Behaviour*, 8(10), 1829–1830. doi:10.1038/s41562-024-01995-5.
 - **`2025-ortmann-of-opaque-oracles.pdf`**. Ortmann, J. (2025). "Of Opaque Oracles: Epistemic Dependence on AI in Science Poses No Novel Problems for Social Epistemology." *Synthese*, 205, 80. doi:10.1007/s11229-025-04930-x. Open access (CC BY 4.0), but the publisher refuses automated downloads.
 - **`2024-cassinadri-chatgpt-technology-education-tension.pdf`**. Cassinadri, G. (2024). "ChatGPT and the Technology-Education Tension: Applying Contextual Virtue Epistemology to a Cognitive Artifact." *Philosophy & Technology*, 37, 14. doi:10.1007/s13347-024-00701-7. Open access (CC BY 4.0), but the publisher refuses automated downloads.
 - **Aagaard (work not identified)**. Cited alongside Cassinadri and Chiriatti et al. in a 2026-08-09 chat; which work is meant is still to be found.
+
+## Not sought
+
+- **`1905-jung-cryptomnesia.pdf`**. Jung, C. G. (1905). "Cryptomnesia." In *Collected Works*, vol. 1, *Psychiatric Studies*, trans. R. F. C. Hull. Princeton University Press. The CW listing dates it 1904. Not sought: the Nietzsche–Kerner case the articles use is checked in the 1902 dissertation (1916 translation, held above), and no article cites the essay itself. Seek it if one does.
