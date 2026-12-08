@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<!--
+  provenance:
+    artefact:      amanuensimus website — the mark ¶+ (definition page)
+    produced:      2026-12-08
+    session:       Claude Code (Claude Opus 5.5, Anthropic)
+    author:        Simon Bettison — the mark, its form and its meaning
+    collaborator:  model — prose and layout; directed and reviewed
+    responsibility: Simon Bettison
+    source:        ETHICS.md, "The disclosure practice" — this page restates it for readers
+-->
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>¶+ · Amanuensimus</title>
+<meta name="description" content="¶+ at the end of a text means the prose was written with a second hand: a model, named after the mark. What the paraph mark claims, and what it does not.">
+
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://amanuensimus.com/paraph">
+<meta property="og:title" content="¶+ · Amanuensimus">
+<meta property="og:description" content="¶+ at the end of a text means the prose was written with a second hand.">
+<meta property="og:image" content="https://amanuensimus.com/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="The credo &quot;We did this. I answer for it.&quot; straddling a single rule.">
+<meta name="twitter:card" content="summary_large_image">
+<style>
+  /* Tokens and type follow index.html (docs/creative-direction.md); kept inline while the site is two pages. */
+  :root{
+    --ink:       #171717;
+    --graphite:  #6f6f6f;
+    --ground:    #ffffff;
+    --rule:      #171717;
+    --serif: Georgia, "Times New Roman", Times, serif;
+    --mono:  ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, "Liberation Mono", "DejaVu Sans Mono", monospace;
+  }
+  *{ box-sizing: border-box; }
+  html{ font-size: 112.5%; }
+  body{
+    margin: 0;
+    background: var(--ground);
+    color: var(--ink);
+    font-family: var(--serif);
+    line-height: 1.55;
+    -webkit-font-smoothing: antialiased;
+    text-rendering: optimizeLegibility;
+  }
+  .spread{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    max-width: 78rem;
+    margin: 0 auto;
+    min-height: 100vh;
+  }
+  .work{ padding: 7vh 4rem 7vh clamp(1.5rem, 8vw, 7rem); }
+  .behind{
+    padding: 7vh clamp(1.5rem, 8vw, 7rem) 7vh 4rem;
+    border-left: 1px solid var(--rule);
+    font-family: var(--mono);
+    color: var(--graphite);
+    font-size: 0.8rem;
+    line-height: 1.7;
+  }
+  .head{
+    min-height: 3.5rem;
+    display: flex;
+    align-items: flex-end;
+    margin: 0 0 2.4rem 0;
+  }
+  .wordmark{
+    font-size: 1.4rem;
+    line-height: 1;
+    letter-spacing: -0.015em;
+    font-weight: 400;
+    margin: 0;
+  }
+  .wordmark a{ text-decoration: none; }
+  .graft{ color: var(--graphite); }
+  .behind-label{
+    font-size: 0.68rem;
+    letter-spacing: 0.16em;
+    text-transform: uppercase;
+    line-height: 1.4;
+    margin: 0;
+    width: 100%;
+    text-align: right;
+  }
+  .mark{
+    font-size: clamp(3rem, 8vw, 4.5rem);
+    line-height: 1;
+    font-weight: 400;
+    margin: 0 0 2rem 0;
+  }
+  .mark .plus{ color: var(--graphite); }
+  .hero{ font-size: 1.5rem; line-height: 1.3; margin: 0 0 2.4rem 0; }
+  .work p{ margin: 0 0 1.3rem 0; max-width: 34rem; }
+  code{ font-family: var(--mono); font-size: 0.85em; }
+  table{ border-collapse: collapse; margin: 0 0 1.3rem 0; font-size: 0.85rem; }
+  .names{ overflow-x: auto; margin: 0 0 1.3rem 0; }
+  .names table{ margin: 0; }
+  td code{ white-space: nowrap; }
+  th, td{ text-align: left; padding: 0.3rem 1.2rem 0.3rem 0; vertical-align: top; }
+  th{ font-weight: 400; color: var(--graphite); font-family: var(--mono); font-size: 0.68rem; letter-spacing: 0.04em; text-transform: uppercase; }
+  a{ color: inherit; text-underline-offset: 0.15em; }
+  .note{ margin: 0 0 2rem 0; }
+  .key{
+    display: block;
+    color: var(--ink);
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+    font-size: 0.68rem;
+    margin-bottom: 0.5rem;
+  }
+  .disclosure{ margin-top: 3.4rem; }
+  .disclosure p{ margin: 0 0 0.9rem 0; }
+  .footer{
+    font-family: var(--mono);
+    font-size: 0.68rem;
+    color: var(--graphite);
+    letter-spacing: 0.04em;
+    max-width: 78rem;
+    margin: 0 auto;
+    padding: 2.5rem clamp(1.5rem, 8vw, 7rem) 3rem;
+  }
+  .footer .rights{ display: block; margin-top: 0.7rem; }
+  @media (max-width: 48rem){
+    .spread{ grid-template-columns: 1fr; max-width: 40rem; min-height: 0; }
+    .work{ padding: 6vh 7vw 0 7vw; }
+    .behind{
+      border-left: 0;
+      border-top: 1px solid var(--rule);
+      margin-top: 4vh;
+      padding: 5vh 7vw 8vh 7vw;
+    }
+    .work p, .hero{ max-width: none; }
+    .head{ min-height: 0; margin-bottom: 1.6rem; }
+    table{ font-size: 0.78rem; }
+  }
+</style>
+</head>
+<body>
+<main class="spread">
+
+  <article class="work">
+    <div class="head"><p class="wordmark"><a href="/">amanuensi<span class="graft">mus</span></a></p></div>
+
+    <h1 class="mark">¶<span class="plus">+</span></h1>
+
+    <p class="hero">At the end of a text, ¶+ means: this prose was written with a second hand.</p>
+
+    <p>The name after the mark is the model: <code>¶+opus-5.5</code> is Claude Opus 5.5, made by Anthropic. Several models are joined with a plus: <code>¶+opus-5.5+fable-5.2</code>.</p>
+
+    <p>The pilcrow, ¶, makes the claim one about the prose: the wording, the rendering. The plus is the second hand. Together they are the typed form of the paraph, this project's mark, a pilcrow split between two hands.</p>
+
+    <p>The mark does not say where the ideas came from, how much of the wording is the model's, or that any part is free of it. A fuller disclosure says those things where there is room for one. What the mark does say is that the author answers for all of it. Attribution follows responsibility, not keystrokes.</p>
+
+    <p>It stays due however closely the prose comes to sound like its author. It discloses the collaboration, not whether you could have detected it.</p>
+
+    <div class="names"><table>
+      <tr><th>Mark</th><th>Model</th><th>Vendor</th><th>Identifier</th></tr>
+      <tr><td><code>opus-5.5</code></td><td>Claude Opus 5.5</td><td>Anthropic</td><td><code>claude-opus-5-5</code></td></tr>
+      <tr><td><code>fable-5.2</code></td><td>Claude Fable 5.2</td><td>Anthropic</td><td><code>claude-fable-5-2</code></td></tr>
+    </table></div>
+
+    <p>A model is named as its vendor names it, lowercased, with spaces as hyphens and dots kept. The table grows as the mark meets new models.</p>
+  </article>
+
+  <aside class="behind">
+    <div class="head"><p class="behind-label">The work behind the work</p></div>
+
+    <div class="note">
+      <span class="key">On the name</span>
+      A paraph is the flourish after a signature, made originally to guard against forgery. The word comes from Latin <em>paragraphus</em>, the mark that also gave the pilcrow its work. A mark added to text that someone signs.
+    </div>
+
+    <div class="note">
+      <span class="key">On what came before</span>
+      Others mark AI text too: IBM's <a href="https://www.research.ibm.com/blog/AI-attribution-toolkit">AI Attribution Toolkit</a> writes coded statements on the Creative Commons pattern; Tim Boucher <a href="https://www.timboucher.ca/?p=5287">uses ⁙ and ⁘</a>; a <a href="https://www.w3.org/groups/cg/ai-content-disclosure">W3C community group</a> and an IETF draft work on machine-readable forms. None of them uses the pilcrow.
+    </div>
+
+    <div class="note">
+      <span class="key">On where it is defined</span>
+      The source is the disclosure practice in <a href="https://github.com/sgbett/amanuensimus/blob/master/ETHICS.md">ETHICS.md</a>; this page restates it for readers. Changes are kept in <a href="https://github.com/sgbett/amanuensimus/commits/master/ETHICS.md">its history</a>.
+    </div>
+
+    <div class="disclosure">
+      <span class="key">Provenance</span>
+      <p>The mark, its form and its meaning are Simon Bettison's, decided on 8 December 2026. This page was written the same day in a Claude Code session; the prose is the model's, directed and reviewed. Simon takes responsibility for it.</p>
+      <p>¶+opus-5.5</p>
+    </div>
+  </aside>
+
+</main>
+
+<footer class="footer">
+  <a href="/">Amanuensimus</a> ·
+  <a href="https://github.com/sgbett/amanuensimus/blob/master/ETHICS.md">Ethics</a> ·
+  <a href="https://github.com/sgbett/amanuensimus">Source</a>
+  <span class="rights">First published 8 December 2026 · © 2026 Simon Bettison · MIT</span>
+</footer>
+</body>
+</html>

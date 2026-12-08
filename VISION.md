@@ -34,7 +34,7 @@ Every artefact carries a machine-readable provenance manifest that renders into 
 
 - **Records the collaboration** — models used, sessions, prompts and iterations, human edits, adversarial reviews
 - **Distinguishes contribution types** — framework/argument/conclusion (human) vs prose/rendering (collaborative)
-- **Generates venue-appropriate disclosure** — academic long-form (section 1.2 shape), professional (footer note), popular (byline addendum), transactional (message-level flag)
+- **Generates venue-appropriate disclosure** — academic long-form (section 1.2 shape), professional (footer note), popular (byline addendum), transactional (message-level flag: the mark `¶+<model>`, defined in ETHICS.md)
 - **Verifies against templates** — does this disclosure meet the bar for target venue X?
 
 Owns and exposes: `provenance.record()`, `provenance.manifest()`, `provenance.render(venue=...)`.

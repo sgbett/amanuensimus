@@ -60,7 +60,7 @@ amanuensimus/
 └── requirements.txt
 ```
 
-## Decisions locked (2026-07-16)
+## Decisions locked (2026-07-16 unless dated)
 
 1. **Name: Amanuensimus.** Portmanteau, Jungian, zero-collision. Domains registered.
 2. **Four pillars, not three.** Voice fidelity + disclosure integrity + bias mitigation + reader-side integrity. Reading is not a sibling project.
@@ -69,6 +69,7 @@ amanuensimus/
 5. **Documentation-first cadence** — no code until VISION.md and ETHICS.md stabilise. Pattern proven on an earlier project.
 6. **Measurement math lifted from the earlier style-transfer experiment, not reimplemented.** Anything it does well is imported wholesale.
 7. **Disclosure exemplar is section 1.2 of the crypto paper.** Any generated disclosure targets that standard by default, adapted per venue.
+8. **The disclosure mark is `¶+<model>`** (2026-12-08). The typed form of the paraph, defined in ETHICS.md ("The disclosure practice") and at amanuensimus.com/paraph. Rejected: `¶|` and `|¶` (private symbolism; a pipe breaks Markdown tables and reads as a separator), `¶—` (trades on the "em dash means AI" stereotype instead of saying who did what, concedes VISION failure mode 2, and will date), bare `¶` (already a footnote mark, and an unfamiliar one). The convention gets a version number only when a change would alter what a mark already in use means.
 
 ## Conventions
 

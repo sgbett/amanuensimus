@@ -76,6 +76,15 @@ Amanuensimus generates disclosure to this standard by default, adapted per venue
 
 Same substance as section 1.2; more honest metaphysics. Less "I did this, the model helped"; more "we did this, I answer for it". The latter is closer to how it actually worked and is easier to defend under adversarial questioning because it stops trying to draw a line that doesn't hold up.
 
+**The mark: `¶+`.** Where a venue has room for nothing longer, the disclosure shrinks to a mark at the end of the text: `¶+` and the model, as in `¶+opus-5.5`, with `+` joining several (`¶+opus-5.5+fable-5.2`).
+
+- `¶`, the pilcrow, scopes the claim to the prose; `+` is the second hand. The mark is the typed form of the paraph, the project's pilcrow split between two hands (`docs/creative-direction.md`), and the image takes its place wherever an image can be used.
+- The model is named as its vendor names it, lowercased, with spaces as hyphens and dots kept: `opus-5.5`, not the API identifier `claude-opus-5-5`. The definition page maps each name to its vendor and identifier.
+- It claims a second hand in the prose, and the author's responsibility for all of it. It does not say where the ideas came from, how much of the wording is the model's, or that any part is free of it: that is the fuller disclosure's work, where there is room for one.
+- It stays due however closely the prose comes to sound like its author. It discloses the collaboration, not whether a reader could have detected it.
+- It is a disclosure only if a reader who wonders what it means can find out. The definition is public at amanuensimus.com/paraph, and the mark links there wherever the venue allows. Where it doesn't, the mark is opaque until the convention is known: an accepted cost of starting.
+- It is the transactional rendering, VISION's "message-level flag", and richer renderings may end with it too. It renders the provenance record rather than citing an outside scheme; once artefacts carry manifests, a mark that can link may link to its artefact's own.
+
 ## Reader-side integrity
 
 The compact only holds if readers accept parallel responsibility. Amanuensimus explicitly builds reader-side tooling because without it, the authorship norms are stranded.
