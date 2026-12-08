@@ -59,7 +59,7 @@ The parallel practice for reading — the fuzziest pillar, even in VISION. Sharp
 
 ## The trilogy
 1. **Bias in AI synthesis** — *planned.* Data: the abandoned crypto-review v1. Sits on the bias pillar.
-2. **The authorship paper** — *done.* The published crypto review; §1.2 is the canonical disclosure. The proof case.
+2. **The demonstration: the crypto review** — *done.* Public on ResearchGate; §1.2 is the canonical disclosure. The proof case: it demonstrates the framework, and the theory of authorship is argued separately.
 3. **Reading in the age of collaborative authorship** — *planned.* The reader-side pillar; arguably the most important — the reading norms the other two depend on. Wright (2026) and the audit-culture literature it assembles are source material — see procedural-abundance.md.
 
 ## Site — v2 design backlog
@@ -68,7 +68,7 @@ Explored, reconciled and deferred from v1 (detail in creative-direction.md; raw 
 - [ ] Voicing gauge — declare how voiced the prose is; advance it *with* the voice pillar.
 - [ ] Design-as-amendment — the visual system as an anti-erasure ledger.
 - [ ] Publish VISION/ETHICS as pages and restore the in-page doors (currently linked to GitHub).
-- [ ] Restore the "proof case" door once the crypto review has a public home.
+- [ ] Restore the "proof case" door: the crypto review is public as Bettison, S. (2026), *Cryptographic Implementation Security: A Review of the Empirical Evidence*, ResearchGate, doi:10.13140/RG.2.2.25788.60802.
 
 ## Open decisions — gates, not deliverables
 - Multi-author profiles — the downstream consumer needs several authors.

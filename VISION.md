@@ -110,7 +110,7 @@ Not "downloads" or "adoption". This is a framework project; success looks like:
 - The disclosure practice Simon has been using solo becomes reproducible by others without them needing to reinvent it
 - Reader-side norms exist as concrete artefacts (tools, templates) that early adopters can point to
 - The three-paper trilogy is completed and each paper visibly embodies the framework
-- The framework serves as a working reference for Simon's potential thesis on AI-collaborative cognition
+- The framework supplies practice evidence for a theory of AI-collaborative cognition, tested separately
 
 ## Open questions
 
@@ -121,4 +121,4 @@ Not "downloads" or "adoption". This is a framework project; success looks like:
 5. **Provenance during private drafting vs published artefact.** How much of the working process is captured? Every session verbatim? Summary manifests? Tension between fidelity and readability of the disclosure.
 6. **Trademark.** Simon has the domains; does he trademark "Amanuensimus"? Depends on distribution model in (1).
 7. **The reader whose norms haven't caught up.** Even with perfect reader-side tooling, mainstream readers won't use it. Does Amanuensimus (or its ETHICS document) speak to the norm-change problem, or only to those already willing?
-8. **Marking up the hands.** Disclosure covers the whole artefact, and ETHICS attributes by responsibility, not by sentence. What conventions would mark which hand produced what, or cite a session as a source, without implying the boundary is clean? The site already runs one ("a convention, openly declared"), and its v2 arc has the divide blurring as the voice gauge rises towards "indiscernible from the author": a candidate for how markup conventions get adopted in practice. Relates to (5).
+8. **Marking up the hands.** Disclosure covers the whole artefact, and ETHICS attributes by responsibility, not by sentence. What conventions would mark which hand produced what, or cite a session as a source, without implying the boundary is clean? The site already runs one ("a convention, openly declared"), and its v2 arc has the divide blurring as the voice gauge rises towards "indiscernible from the author": a candidate for how markup conventions get adopted in practice. Relates to (5). The mark `¶+` (ETHICS) covers the whole-text case: it says a second hand wrote, not where. Marking spans, and citing a session as a source, stay open.

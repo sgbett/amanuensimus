@@ -27,7 +27,7 @@ Cognition is not fully bounded by the skull. A notebook that reliably holds your
 
 The tradition since Clark and Chalmers: 4E cognition (embodied, embedded, enacted, extended); Karen Barad on the ontology of collaboration; Evan Thompson on the phenomenology of thought. AI-collaborative cognition connects to what's already there. Amanuensimus is one instance of tooling that makes the connection legible in practice.
 
-The neurodivergent-cognition vantage adds a specific claim to this tradition: cognitive scaffolding is not a compensation for atypical minds; it is the actual shape of *all* cognition, more visible in some brains than in others. Neurodivergent cognition makes visible the scaffolds neurotypical cognition uses invisibly and calls "just thinking". Writing from that vantage is not applying philosophy to a special case — it is contributing evidence the philosophy has been under-served by.
+The neurodivergent-cognition vantage adds a working claim to this tradition, held under test: that cognitive scaffolding is not a compensation for atypical minds but the actual shape of *all* cognition, more visible in some brains than in others, so that neurodivergent cognition makes visible the scaffolds neurotypical cognition uses invisibly and calls "just thinking". If it holds, writing from that vantage is not applying philosophy to a special case — it is contributing evidence the philosophy has been under-served by.
 
 ## The ghostwriter analogy
 
@@ -47,6 +47,8 @@ These belong in the ethics document because ducking them would be dishonest.
 **1. Extended mind, at its limit, does not distinguish authorship from imitation.**
 
 If reading X and being changed by X counts as ideation, then sophisticated imitation — internalising an author's patterns until you produce indistinguishable work — differs from authorship only in the responsibility criterion above. Which is right. That is the actual distinction and it always was. Plagiarism is wrong not because you re-used words; it is wrong because you can't defend, extend, or take responsibility for them in the way authorship requires. The extended-mind frame clarifies both the wrongness of plagiarism and the rightness of AI-assisted authorship — *by the same test*.
+
+*Under test:* Earp, Yuan, Koplin and Porsdam Mann (2025, "The Provenance Problem") argue that plagiarism also wrongs the uncredited source, a wrong this test does not reach: someone who can defend, extend and answer for a borrowed idea has still taken its credit.
 
 **2. Not all AI-assisted output is equally yours.**
 
@@ -126,7 +128,7 @@ Concretely:
 Three papers being scoped, all embodying the framework:
 
 1. **Bias in AI synthesis** — methodology honesty. Uses the abandoned first version of the crypto paper as data. Amanuensimus's bias-mitigation pillar is where this work sits.
-2. **The authorship framework paper** — already published; the crypto review with its section 1.2 disclosure is the demonstration.
+2. **The demonstration: the crypto review** — public; its section 1.2 disclosure shows the practice at work. It demonstrates the framework rather than arguing it: the theory of authorship is argued separately.
 3. **Reading in the age of collaborative authorship** — evaluation honesty. Reader-side pillar is where this work sits.
 
 Different instances of one underlying thesis: *the AI transition demands new integrity practices on every side of the knowledge-production loop, because the old proxies (labour, familiarity, visible effort) have decoupled from the things they were proxies for.*

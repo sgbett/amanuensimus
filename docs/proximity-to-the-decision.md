@@ -58,7 +58,7 @@ A related specimen: the message this note is drawn from began as a carefully wor
 - **Roadmap, pillar 2:** the manifest records decisions as well as prose, noting which the human chose and on what presented context. That is the "locus of human verification" requirement applied to agent work.
 - **Roadmap, pillar 2: a decision record as a first concrete artefact.** The protocol already sorts each decision by where the human stood: decided by them, confirmed by them on presented context, or never put to them. A record of those is the unit the manifest's "locus of human verification" asks for, and agent-assisted work produces the data every day. Its format can be specified, and records kept by hand, before any code exists, so it could be the framework's first concrete artefact without breaking the documentation-first cadence.
 - **Roadmap, pillar 3:** decision presentation as a bias surface; the anchoring question above.
-- **VISION, open questions:** offloading against growth, with proximity to the decision as the working hypothesis; it feeds the thesis on AI-collaborative cognition in the success criteria.
+- **VISION, open questions:** offloading against growth, with proximity to the decision as the working hypothesis; it is practice evidence for the theory of AI-collaborative cognition that the success criteria say is tested separately.
 - **ETHICS, implication 2:** extend "not all AI-assisted output is equally yours" to decisions: a ratified decision is owned only as thickly as it was engaged with.
 
 ## Provenance
