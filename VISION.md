@@ -68,6 +68,8 @@ Owns and exposes: `reading.probe()`, `reading.summarise()`, `reading.record()`.
 
 **From "ghostwriter":** the name accurately captured the ethical framing (ghostwriting is legitimate, disclosed, respectable) but was too on-the-nose and risked triggering the wrong classifiers. Amanuensimus retains the ghostwriter analogy in the ETHICS document but names the project literarily rather than transactionally. The Jungian gesture (animus-as-interior-interlocutor) also matches the extended-mind philosophical grounding the project rests on.
 
+The ghostwriter's motive survives the rename. Amanuensimus began as a ghostwriter: a way to make collaborative output sound like its author, so that the work would be accepted and the author credible. It has grown into a rejection of the view that work made with generative AI is not your own, and the first motive stays inside the second. Without it the argument would be substance over style, and authorship takes both: the aim is AI collaboration whose output keeps the author's voice (pillar 1).
+
 ## Trust asymmetry and cognitive collaboration
 
 Amanuensimus operates on three asymmetric sources:
