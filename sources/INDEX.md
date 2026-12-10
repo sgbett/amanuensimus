@@ -12,16 +12,9 @@ Primary sources the articles and documents cite. The files themselves sit in the
 
 ## Missing
 
-- **`2006-stark-perfect-elaboration-inflation.pdf`**. Stark, L.-J. & Perfect, T. J. (2006). "Elaboration inflation: How your ideas become mine." *Applied Cognitive Psychology*, 20, 641–648. doi:10.1002/acp.1216.
 - **`1997-marsh-landau-hicks-unconscious-plagiarism.pdf`**. Marsh, R. L., Landau, J. D. & Hicks, J. L. (1997). "Contributions of inadequate source monitoring to unconscious plagiarism during idea generation." *Journal of Experimental Psychology: Learning, Memory, and Cognition*, 23, 886–897.
 - **`1993-johnson-hashtroudi-lindsay-source-monitoring.pdf`**. Johnson, M. K., Hashtroudi, S. & Lindsay, D. S. (1993). "Source monitoring." *Psychological Bulletin*, 114(1), 3–28. doi:10.1037/0033-2909.114.1.3.
 - **`1978-goldman-epistemics.pdf`**. Goldman, A. I. (1978). "Epistemics: The Regulative Theory of Cognition." *Journal of Philosophy*, 75(10), 509–523. doi:10.2307/2025838.
 - **`1986-goldman-epistemology-and-cognition.pdf`**. Goldman, A. I. (1986). *Epistemology and Cognition*. Cambridge, MA: Harvard University Press.
 - **`1999-goldman-knowledge-in-a-social-world.pdf`**. Goldman, A. I. (1999). *Knowledge in a Social World*. Oxford: Oxford University Press.
-- **`1985-hardwig-epistemic-dependence.pdf`**. Hardwig, J. (1985). "Epistemic Dependence." *Journal of Philosophy*, 82(7), 335–349. doi:10.2307/2026523.
-- **`1983-wilson-second-hand-knowledge.pdf`**. Wilson, P. (1983). *Second-Hand Knowledge: An Inquiry into Cognitive Authority*. Westport, CT: Greenwood Press.
-- **`2024-chiriatti-et-al-system-0.pdf`**. Chiriatti, M., Ganapini, M., Panai, E., Ubiali, M. & Riva, G. (2024). "The case for human–AI interaction as system 0 thinking." *Nature Human Behaviour*, 8(10), 1829–1830. doi:10.1038/s41562-024-01995-5.
-- **`2025-ortmann-of-opaque-oracles.pdf`**. Ortmann, J. (2025). "Of Opaque Oracles: Epistemic Dependence on AI in Science Poses No Novel Problems for Social Epistemology." *Synthese*, 205, 80. doi:10.1007/s11229-025-04930-x. Open access (CC BY 4.0), but the publisher refuses automated downloads.
-- **`2024-cassinadri-chatgpt-technology-education-tension.pdf`**. Cassinadri, G. (2024). "ChatGPT and the Technology-Education Tension: Applying Contextual Virtue Epistemology to a Cognitive Artifact." *Philosophy & Technology*, 37, 14. doi:10.1007/s13347-024-00701-7. Open access (CC BY 4.0), but the publisher refuses automated downloads.
-- **Aagaard (work not identified)**. Cited alongside Cassinadri and Chiriatti et al. in a 2026-08-09 chat; which work is meant is still to be found.
 
